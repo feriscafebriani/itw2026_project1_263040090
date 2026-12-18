@@ -3,10 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio-Ferisca Febriyani
-    </title>
+    <title>Portofolio - Ferisca Febriyani</title>
+    <meta name="description" content="Portofolio - Ferisca Febriyani">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <header class="nav">
+        <input type="checkbox" id="nav-toggle" class="nav__check" aria-label="Toggle menu">
+        <div class="nav__inner">
+    <a href="#home" class="nav__logo" aria-label="Home">Ferisca<span>.</span></a>
+    <label for="nav-toggle" class="nav__burger" aria-hidden="true"><i></i><i></i><i></i></label>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+          </nav>
+        </div>
+    </header>
 </body>
 </html>
+
+<main>
+    <section id="home" class="hero">
+  <div class="hero__text">
+    <p class="hero__hello">Hello, I'm</p>
+    <h1>Ferisca<br><em>Febriyani</em></h1>
+    <p class="hero__role">Front-end developer &amp; UI designer</p>
+    <p class="hero__tagline">I turn careful ideas into calm, useable interfaces for brands, products, and the people who use them.</p>
+    <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">Explore My Work</a>
+        <a href="#contact" class="btn btn--secondary">Contact Me</a>
+    </div>
+
+     <div class="hero__visual" aria-hidden="true">
+    <span class="orb orb--1"></span>
+    <span class="orb orb--2"></span>
+    <div class="hero__photo"><span>Photo</span></div>
+    <div class="chip chip--a">Visual Designer</div>
+    <div class="chip chip--b">Storyteller</div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="section__head">
+    <h2>About me</h2>
+    <p>A little about the person behind the pixels.</p>
+  </div>
+  <div class="about">
+    <div class="about__text">
+      <p>Lorem vitae nunc, praesentium aliqua nocturna. Vivamus elementum sem, interdum sollicitudin neque, consequat tempor nulla. Aenean varius, libero at facilisis posuere, magna risus vestibulum sapien.</p>
+      <p>La lumière traverse les fragments du silence, tandis que les ombres deviennent une partie du mouvement. Plusieurs formes apparaissent dans un espace inconnu.</p>
+      <p>Vivere senza confini, attraverso diverse forme di immaginazione. La struttura naturale delle cose presenta una combinazione.</p>
+    </div>
+    <dl class="about__facts">
+      <div><dt>Education</dt><dd>Informatics Engineering Student, Universitas Pasundan</dd></div>
+      <div><dt>Experience</dt><dd>La lumière traverse &amp; et les perspectives.</dd></div>
+      <div><dt>Location</dt><dd>Bandung, West Java, Indonesia</dd></div>
+      <div><dt>Focus</dt><dd>Web development, UI/UX design, Problem Solving</dd></div>
+    </dl>
+  </div>
+</section>
+
+
+
+</main>
